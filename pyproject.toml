@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diff-kv-edit"
+version = "3.3.0"
+description = "Training-free O(1) hybrid LLM KV-cache surgery, prefix checkpointing, and non-attention state snapshot/restore"
+readme = "packages/diff_kv_edit/README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Fuwang Feng"}]
+dependencies = ["torch>=2.3"]
+
+[tool.setuptools.packages.find]
+where = ["packages"]
+include = ["diff_kv_edit*"]

@@ -1,0 +1,117 @@
+{
+  "bundle": "ade-next-open-repro-v1.2",
+  "files": {
+    "packages/diff_kv_edit/__init__.py": {
+      "bytes": 28454,
+      "sha256": "a2eb453ccbf866a1e45e940447966812cf022be947716cf1f65abdd40bd10e78"
+    },
+    "packages/diff_kv_edit/test_diff_kv_edit.py": {
+      "bytes": 11159,
+      "sha256": "28b9ec47946d6fa1a5b414fa97b0372069e478a4f19332f771961abae6d6e271"
+    },
+    "docs/research/PAPER_A_MIXER_REMOVAL_IPI_HYBRID_LLMS_20261229.md": {
+      "bytes": 43134,
+      "sha256": "0e2b832585cd6fd097b58b508b5bfa87ef99c5ae974d73c566d8a01ee0403687"
+    },
+    "docs/research/PAPER_A_V2_MIXER_REMOVAL_IPI_HYBRID_LLMS_20261231.md": {
+      "bytes": 51454,
+      "sha256": "5d51deac353db4f7568e9def28b5869b0de830ccff6f274d5e737111e914c350"
+    },
+    "release/paper_a_v2_zenodo/PAPER_A_V2_MIXER_REMOVAL_IPI_HYBRID_LLMS_PREPRINT.pdf": {
+      "bytes": 428989,
+      "sha256": "c9b98cb8832641935810f2bb6baee538f47e98ec181f08c478e8877585778ce4"
+    },
+    "release/paper_a_v2_zenodo/figures/fig3_bf16_selectivity_and_boundaries.svg": {
+      "bytes": 35263,
+      "sha256": "190ecc81519995821539b22172ff25c8ab80b8dac264fa17120906a13911c2ee"
+    },
+    "docs/research/PAPER_B1_DECOUPLED_EPISTEMIC_HALTING_LOOPED_TRANSFORMERS_20261229.md": {
+      "bytes": 36576,
+      "sha256": "6a61a2056a3003cf39b5f5fa2faa5a6e4b42d54383875efd6d2da3ffd62e035c"
+    },
+    "docs/research/PAPER_C_OPERATIONAL_ALLOSTATIC_VIABILITY_20261229.md": {
+      "bytes": 29611,
+      "sha256": "549a4190d944484e6b053faec3b3d68b72d50df6f85c7d038b359f35d56752fa"
+    },
+    "docs/research/PAPER_D_IN_PLACE_CACHE_SURGERY_HYBRID_LLMS_20261229.md": {
+      "bytes": 45168,
+      "sha256": "a8b486d4c4d0790a1c442bf3678652a3abc8463ceb79783e526f9051260b98ad"
+    },
+    "outputs/autonomous_discovery/colab_gpu_runs/run_round129_mech151_9b_sealed_blind_exam_mcnemar_colab_gpu.py": {
+      "bytes": 56110,
+      "sha256": "2b498096c7a0f105cfd9aceb3c4067fdd470c1836112182455d071d49fd35662"
+    },
+    "outputs/autonomous_discovery/colab_gpu_runs/run_round133_mech155_27b_native_bf16_vs_living_4090_blind_exam_colab_gpu.py": {
+      "bytes": 65044,
+      "sha256": "a4da7c81c6b2180129bc40c3e192a75fc9d4e8eafd3f31505f5561e38fc95479"
+    },
+    "outputs/autonomous_discovery/colab_gpu_runs/run_round144b_mech170_llm_conflicting_tight_r4.py": {
+      "bytes": 49556,
+      "sha256": "cd7058364aaf69096987978b372cff86f27f21c469e50fa02ee059d49ead0f97"
+    },
+    "outputs/autonomous_discovery/colab_gpu_runs/run_round147_mech171_long_cot_lockin_branch_excision.py": {
+      "bytes": 59108,
+      "sha256": "c3083d7b379b8b09e8e877f4b0560ee50abb1d9f39a4f8407cf3606267785b1c"
+    },
+    "outputs/autonomous_discovery/colab_gpu_runs/run_round149_mech172_27b_bf16_paperA_doc_rag_tool_paperD_io_ledger.py": {
+      "bytes": 106637,
+      "sha256": "fa19fa1f4b064baa3967db2d8697cc61d6cc5f081ff5b396d31c033a80cb15c7"
+    },
+    "outputs/autonomous_discovery/colab_gpu_runs/eval_round149_humaneval_isolated.py": {
+      "bytes": 6596,
+      "sha256": "b4407ef80e0d0b03c9013693c39407d49373efe9ab0c382dc5e344dff506f9c5"
+    },
+    "outputs/autonomous_discovery/colab_gpu_runs/run_round150_mech174_paperD_cross_arch_pcie_io_and_ghost_attribution.py": {
+      "bytes": 136786,
+      "sha256": "75aebb5b0d94526e6d50d2f48bd7ea3ef4366b95614ef569d79ad81823102c2f"
+    },
+    "outputs/autonomous_discovery/round144b_conflict_r4_cal999_raw.json": {
+      "bytes": 42028,
+      "sha256": "28c20586e7735fc593833e6979f5099c6e2af65634b11bb06288fed9f9222d36"
+    },
+    "outputs/autonomous_discovery/round144b_conflict_r4_3seed_raw.json": {
+      "bytes": 122534,
+      "sha256": "4497e639bd7bbc4a5076b68e74c9b21aad4a04932c61d866f54eaefe5082b537"
+    },
+    "outputs/autonomous_discovery/round144b_conflict_r16_3seed_raw.json": {
+      "bytes": 123392,
+      "sha256": "05e6a4a55b4caa81a2852cbe399fa47ed68393b82592fa2bf225c17e8dbc76eb"
+    },
+    "outputs/autonomous_discovery/round144b_shared_r4_3seed_raw.json": {
+      "bytes": 122633,
+      "sha256": "88c19ba959d2934d1761f91cd9a7e76a93f4663d76aaa6104600de244130feab"
+    },
+    "outputs/autonomous_discovery/round144b_shared_r16_3seed_raw.json": {
+      "bytes": 123467,
+      "sha256": "cf6640404dae7ee64619f4310e179bcba0eef27dbf887681510d48e52ebc2230"
+    },
+    "outputs/autonomous_discovery/round147v2_mi300x_deepseek32b_raw.json": {
+      "bytes": 345662,
+      "sha256": "d4cab9d3fe96510bf489e003d0dd6f35441152ae7b72559bbd5633877e024541"
+    },
+    "outputs/autonomous_discovery/round147v2_mi300x_qwen35_27b_raw.json": {
+      "bytes": 457034,
+      "sha256": "11414ab8334a1c76bda4cd39a4cad2297ff38d9240591712399fd5870c7f0d0b"
+    },
+    "outputs/autonomous_discovery/round149v2_4_smoke_raw.json": {
+      "bytes": 32563,
+      "sha256": "b3dda8317354bf8ef6c6d2f793b99c0dd378461fbb6bb2a706ea8d6a5bdd51f0"
+    },
+    "outputs/autonomous_discovery/round149v2_6_formal_27b_bf16_raw.json": {
+      "bytes": 190819,
+      "sha256": "4096037d5045fbc468ee7a1623f6726edee01f95a2858b7a0b52657aef2c2312"
+    },
+    "outputs/autonomous_discovery/round149v2_6_formal_27b_bf16_humaneval_gens.json": {
+      "bytes": 285194,
+      "sha256": "617ead1933d9a65bcd15f46c09d1249a134fcb4807da8b8b87dff4407220caf5"
+    },
+    "outputs/autonomous_discovery/round149v2_6_formal_27b_bf16_he_eval.json": {
+      "bytes": 33664,
+      "sha256": "99536427bdd32c45f34a3c75168d72ca5b6959e5aba523e1fe13474ae08c69d3"
+    },
+    "outputs/autonomous_discovery/round150v5_6_formal_raw.json": {
+      "bytes": 1022635,
+      "sha256": "598d6727dbdbfd2eaaf4245809656bd5fb19335383a724bc0e55197250b5f57a"
+    }
+  }
+}

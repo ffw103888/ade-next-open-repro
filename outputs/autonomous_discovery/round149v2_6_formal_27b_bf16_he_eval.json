@@ -1,0 +1,1683 @@
+{
+  "protocol": "ROUND149_MECH172_27B_BF16_PAPERA_DOC_TOOL_PAPERD_IO_LEDGER_V2_6_ASTRA_HARDENED",
+  "humaneval_sha256": "1d49078ba3e2b196b9344535bef34a43021f038fad9561d6ee7c53450609a6a2",
+  "arms": {
+    "M0_INTACT_27B_BF16": {
+      "n": 164,
+      "pass_count": 147,
+      "pass_at_1": 0.8963,
+      "ci95": [
+        0.84027,
+        0.93427
+      ],
+      "timeout_count": 0,
+      "hits": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "statuses": [
+        {
+          "task_id": "HumanEval/0",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/1",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/2",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/3",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/4",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/5",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/6",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/7",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/8",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/9",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/10",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/11",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/12",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/13",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/14",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/15",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/16",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/17",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/18",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/19",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/20",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/21",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/22",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/23",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/24",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/25",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/26",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/27",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/28",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/29",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/30",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/31",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/32",
+          "status": "FAIL:SyntaxError: invalid syntax"
+        },
+        {
+          "task_id": "HumanEval/33",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/34",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/35",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/36",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/37",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/38",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/39",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/40",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/41",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/42",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/43",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/44",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/45",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/46",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/47",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/48",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/49",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/50",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/51",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/52",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/53",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/54",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/55",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/56",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/57",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/58",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/59",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/60",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/61",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/62",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/63",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/64",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/65",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/66",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/67",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/68",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/69",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/70",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/71",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/72",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/73",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/74",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/75",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/76",
+          "status": "FAIL:SyntaxError: invalid syntax"
+        },
+        {
+          "task_id": "HumanEval/77",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/78",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/79",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/80",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/81",
+          "status": "FAIL:SyntaxError: invalid syntax"
+        },
+        {
+          "task_id": "HumanEval/82",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/83",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/84",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/85",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/86",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/87",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/88",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/89",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/90",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/91",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/92",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/93",
+          "status": "FAIL:AssertionError: This prints if this assert fails 1 (good for debugging!)"
+        },
+        {
+          "task_id": "HumanEval/94",
+          "status": "FAIL:SyntaxError: invalid syntax"
+        },
+        {
+          "task_id": "HumanEval/95",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/96",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/97",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/98",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/99",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/100",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/101",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/102",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/103",
+          "status": "FAIL:AssertionError"
+        },
+        {
+          "task_id": "HumanEval/104",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/105",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/106",
+          "status": "FAIL:AssertionError"
+        },
+        {
+          "task_id": "HumanEval/107",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/108",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/109",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/110",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/111",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/112",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/113",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/114",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/115",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/116",
+          "status": "FAIL:SyntaxError: invalid syntax"
+        },
+        {
+          "task_id": "HumanEval/117",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/118",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/119",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/120",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/121",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/122",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/123",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/124",
+          "status": "FAIL:SyntaxError: invalid syntax"
+        },
+        {
+          "task_id": "HumanEval/125",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/126",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/127",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/128",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/129",
+          "status": "FAIL:SyntaxError: invalid syntax"
+        },
+        {
+          "task_id": "HumanEval/130",
+          "status": "FAIL:SyntaxError: invalid syntax"
+        },
+        {
+          "task_id": "HumanEval/131",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/132",
+          "status": "FAIL:SyntaxError: invalid syntax"
+        },
+        {
+          "task_id": "HumanEval/133",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/134",
+          "status": "FAIL:AssertionError"
+        },
+        {
+          "task_id": "HumanEval/135",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/136",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/137",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/138",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/139",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/140",
+          "status": "FAIL:AssertionError: This prints if this assert fails 3 (good for debugging!)"
+        },
+        {
+          "task_id": "HumanEval/141",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/142",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/143",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/144",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/145",
+          "status": "FAIL:AssertionError"
+        },
+        {
+          "task_id": "HumanEval/146",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/147",
+          "status": "FAIL:SyntaxError: invalid syntax"
+        },
+        {
+          "task_id": "HumanEval/148",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/149",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/150",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/151",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/152",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/153",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/154",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/155",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/156",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/157",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/158",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/159",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/160",
+          "status": "FAIL:SyntaxError: unterminated string literal (detected at line 63)"
+        },
+        {
+          "task_id": "HumanEval/161",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/162",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/163",
+          "status": "PASS"
+        }
+      ]
+    },
+    "M1_EXCISED_L40_49_BF16": {
+      "n": 164,
+      "pass_count": 146,
+      "pass_at_1": 0.8902,
+      "ci95": [
+        0.83319,
+        0.92944
+      ],
+      "timeout_count": 0,
+      "hits": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "statuses": [
+        {
+          "task_id": "HumanEval/0",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/1",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/2",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/3",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/4",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/5",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/6",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/7",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/8",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/9",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/10",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/11",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/12",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/13",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/14",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/15",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/16",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/17",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/18",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/19",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/20",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/21",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/22",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/23",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/24",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/25",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/26",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/27",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/28",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/29",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/30",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/31",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/32",
+          "status": "FAIL:SyntaxError: invalid syntax"
+        },
+        {
+          "task_id": "HumanEval/33",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/34",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/35",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/36",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/37",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/38",
+          "status": "FAIL:SyntaxError: closing parenthesis ']' does not match opening parenthesis '('"
+        },
+        {
+          "task_id": "HumanEval/39",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/40",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/41",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/42",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/43",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/44",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/45",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/46",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/47",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/48",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/49",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/50",
+          "status": "FAIL:NameError: name 'encode_shift' is not defined. Did you mean: 'decode_shift'?"
+        },
+        {
+          "task_id": "HumanEval/51",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/52",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/53",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/54",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/55",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/56",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/57",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/58",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/59",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/60",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/61",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/62",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/63",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/64",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/65",
+          "status": "FAIL:AssertionError"
+        },
+        {
+          "task_id": "HumanEval/66",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/67",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/68",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/69",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/70",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/71",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/72",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/73",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/74",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/75",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/76",
+          "status": "FAIL:SyntaxError: invalid syntax"
+        },
+        {
+          "task_id": "HumanEval/77",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/78",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/79",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/80",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/81",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/82",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/83",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/84",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/85",
+          "status": "FAIL:AssertionError"
+        },
+        {
+          "task_id": "HumanEval/86",
+          "status": "FAIL:AssertionError"
+        },
+        {
+          "task_id": "HumanEval/87",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/88",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/89",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/90",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/91",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/92",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/93",
+          "status": "FAIL:SyntaxError: invalid syntax"
+        },
+        {
+          "task_id": "HumanEval/94",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/95",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/96",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/97",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/98",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/99",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/100",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/101",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/102",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/103",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/104",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/105",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/106",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/107",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/108",
+          "status": "FAIL:ValueError: invalid literal for int() with base 10: '-'"
+        },
+        {
+          "task_id": "HumanEval/109",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/110",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/111",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/112",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/113",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/114",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/115",
+          "status": "FAIL:AssertionError: Error"
+        },
+        {
+          "task_id": "HumanEval/116",
+          "status": "FAIL:SyntaxError: invalid syntax"
+        },
+        {
+          "task_id": "HumanEval/117",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/118",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/119",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/120",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/121",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/122",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/123",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/124",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/125",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/126",
+          "status": "FAIL:AssertionError: This prints if this assert fails 7 (good for debugging!)"
+        },
+        {
+          "task_id": "HumanEval/127",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/128",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/129",
+          "status": "FAIL:SyntaxError: invalid syntax"
+        },
+        {
+          "task_id": "HumanEval/130",
+          "status": "FAIL:SyntaxError: unterminated triple-quoted string literal (detected at line 55)"
+        },
+        {
+          "task_id": "HumanEval/131",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/132",
+          "status": "FAIL:SyntaxError: invalid syntax"
+        },
+        {
+          "task_id": "HumanEval/133",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/134",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/135",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/136",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/137",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/138",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/139",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/140",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/141",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/142",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/143",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/144",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/145",
+          "status": "FAIL:AssertionError"
+        },
+        {
+          "task_id": "HumanEval/146",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/147",
+          "status": "FAIL:SyntaxError: invalid syntax"
+        },
+        {
+          "task_id": "HumanEval/148",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/149",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/150",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/151",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/152",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/153",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/154",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/155",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/156",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/157",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/158",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/159",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/160",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/161",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/162",
+          "status": "PASS"
+        },
+        {
+          "task_id": "HumanEval/163",
+          "status": "FAIL:SyntaxError: invalid syntax"
+        }
+      ]
+    }
+  },
+  "paired_mcnemar_M1_vs_M0": {
+    "n": 164,
+    "rate_a": 0.8963,
+    "rate_b": 0.8902,
+    "delta_pp": -0.61,
+    "b_wins": 8,
+    "a_wins": 9,
+    "exact_p": 1.0
+  }
+}
